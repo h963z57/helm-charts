@@ -57,6 +57,7 @@
 #             - headers-cors-allow-all
 #             - keycloak-auth
 #             - basic-auth
+#             - hsts
 #           address:
 #             type: string
 #             minLength: 1

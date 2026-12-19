@@ -154,7 +154,8 @@
                     "nextcloud-1",
                     "headers-cors-allow-all",
                     "keycloak-auth",
-                    "basic-auth"
+                    "basic-auth",
+                    "hsts"
                   ],
                   "required": []
                 },
