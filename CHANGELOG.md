@@ -1,5 +1,9 @@
 # Changelog
 
+## [6.1.0] - 19-Dec-2026
+### Added
+- hsts-mw
+
 ## [6.0.4] - 26-Nov-2026
 ### Added
 - default memory storage for redis
